@@ -48,7 +48,7 @@ Vela VPN —— 本地优先的节点工作台，提供 Android 与 Windows 桌�
 - Windows：优化分应用面板与应用选择交互，设置页 / 首页 / 侧栏同步显示分应用范围
 - Android：VPN 开启中修改范围会自动断开并按新范围重连；空列表无法保存
 - Android：修复冷启动开启分应用 VPN 时系统通知仍显示整机接管的问题
-- 已在 vivo PA2170（Android 14）真机验证分应用分流；Windows 端通过 139 项原生界面回归与 `sing-box check` 配置校验
+- 已在 vivo PA2170（Android 14）真机验证分应用分流；Windows 端已通过真实 Wintun TUN 端到端实测（白名单应用经代理、非白名单应用直连、显式混合代理可用）、139 项原生界面回归与 `sing-box check` 配置校验
 
 ## 版本 0.8.1
 
